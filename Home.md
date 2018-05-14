@@ -29,7 +29,7 @@ Sample code and recipes on Concourse CI pipelines and deployments.
   - [Deploying a Private Docker Registry with Bosh](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/private-docker-registry/docker-registry-release)  
 
 <img src="http://www.cbronline.com/wp-content/uploads/2017/07/Pivotal-Cloud-Foundry.png" alt="Pipeline Samples" width="60" align="right" style="margin: 20px 20px 20px 0;"/>
-<img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse concourse_pipeline_level_secrets_path" width="50" align="right" style="margin: 20px 5px 20px 0;"/>
+<img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse concourse_pipeline_level_secrets_path" width="50" align="right" style="margin: 20px 2px 20px 0;"/>
 
 ### **[Sample PCF Pipelines](.)**  
   - [PKS tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/pipelines/pcf/pks/install-pks)  
@@ -38,7 +38,7 @@ Sample code and recipes on Concourse CI pipelines and deployments.
 
 
 <img src="https://cdn1.iconfinder.com/data/icons/universal-signs-symbols/128/recycle-green-512.png" alt="Concourse concourse_pipeline_level_secrets_path" width="50" align="right" style="margin: 20px 20px 20px 0;"/>
-<img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse Pipelines" width="50" align="right" style="margin: 20px 5px 20px 0"/>
+<img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse Pipelines" width="50" align="right" style="margin: 20px 2px 20px 0"/>
 
 ### **[Reusable Pipelines Tasks](.)**  
   - [Configure PCF Tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/configure-tile)  
