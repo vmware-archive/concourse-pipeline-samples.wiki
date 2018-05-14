@@ -43,7 +43,7 @@ Sample code and recipes on Concourse CI pipelines and deployments.
 ### **[Reusable Pipelines Tasks](.)**  
   - [Configure PCF Tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/configure-tile)  
   - [Configure PKS CLI User](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/configure-pks-cli-user)  
-  - [Configure PKS Cluster](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/configure-pks-cluster)  
+  - [Create PKS Cluster](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/create-pks-cluster)  
   - [Delete PKS Cluster](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/delete-pks-cluster)  
   - [Configure VMWare NSX-V artifacts](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/vsphere/nsxv)  
   - [Configure VMWare NSX-T artifacts](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/vsphere/nsxt)  
