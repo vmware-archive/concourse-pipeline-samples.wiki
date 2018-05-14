@@ -32,8 +32,8 @@ Sample code and recipes on Concourse CI pipelines and deployments.
 <img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse concourse_pipeline_level_secrets_path" width="50" align="right" style="margin: 20px 5px 20px 0;"/>
 
 ### **[Sample PCF Pipelines](.)**  
-  - [PKS tile](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/pipelines/pcf/pks/install-pks)  
-  - [VMWare Harbor tile](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/pipelines/vmware/install-harbor)  
+  - [PKS tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/pipelines/pcf/pks/install-pks)  
+  - [VMWare Harbor tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/pipelines/vmware/install-harbor)  
 
 
 
@@ -41,12 +41,12 @@ Sample code and recipes on Concourse CI pipelines and deployments.
 <img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Concourse Pipelines" width="50" align="right" style="margin: 20px 5px 20px 0"/>
 
 ### **[Reusable Pipelines Tasks](.)**  
-  - [Configure PCF Tile](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/pcf/configure-tile)  
-  - [Configure PKS CLI User](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/pcf/pks/configure-pks-cli-user)  
-  - [Configure PKS Cluster](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/pcf/pks/configure-pks-cluster)  
-  - [Delete PKS Cluster](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/pcf/pks/delete-pks-cluster)  
-  - [Configure VMWare NSX-V artifacts](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/vsphere/nsxv)  
-  - [Configure VMWare NSX-T artifacts](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/tasks/vsphere/nsxt)  
+  - [Configure PCF Tile](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/configure-tile)  
+  - [Configure PKS CLI User](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/configure-pks-cli-user)  
+  - [Configure PKS Cluster](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/configure-pks-cluster)  
+  - [Delete PKS Cluster](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/pcf/pks/delete-pks-cluster)  
+  - [Configure VMWare NSX-V artifacts](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/vsphere/nsxv)  
+  - [Configure VMWare NSX-T artifacts](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/vsphere/nsxt)  
 
 
 
