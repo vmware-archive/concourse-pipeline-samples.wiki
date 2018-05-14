@@ -1,7 +1,5 @@
 <img src="https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/c0-logo-01.png" alt="Concourse" height="70" align="right"/>
 
-# Concourse Samples and Recipes
-
 Sample code and recipes on Concourse CI pipelines and deployments.
 
 ## Table of Contents
