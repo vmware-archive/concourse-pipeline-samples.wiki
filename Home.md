@@ -1,25 +1,42 @@
-# Concourse How-To's and Samples
+<img src="https://pivotal.gallerycdn.vsassets.io/extensions/pivotal/vscode-concourse/0.1.3/1517353139519/Microsoft.VisualStudio.Services.Icons.Default" alt="Customer[0]" height="70" align="right"/><img src="https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/c0-logo-01.png" alt="Concourse" height="70" align="right"/>
 
-This repository provides sample code and recipes on Concourse CI pipelines and deployments.
+# Concourse Samples and Recipes
 
-- [Blue-Green application deployment pipeline](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/blue-green-app-deployment)  
-[![Blue-Green application deployment pipeline](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/bg-pipeline-icon.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/blue-green-app-deployment)
+Sample code and recipes on Concourse CI pipelines and deployments.
 
-- [Application pipeline using multiple CF spaces](https://github.com/pivotalservices/sample-app-pipeline)  
-[![Multi-space pipeline](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/multi-spaces-pipeline.jpg)](https://github.com/pivotalservices/sample-app-pipeline)
+## Table of Contents
 
-- [PCF Backup CI pipeline using CFOps](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/pcf-cfops-backup)  
-[![Main application screenshot](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/cfops-pipeline.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/pcf-cfops-backup)  
+<img src="https://raw.githubusercontent.com/lsilvapvt/misc-support-files/master/docs/images/pipeline-patterns-02.png" alt="Concourse Pipeline Patterns" width="100" align="right" style="margin: 20px;"/>
 
-- [Deploying Concourse on Bosh-lite](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-on-bosh-lite)  
-[![Deploying Concourse on Bosh-lite](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/concourse-and-bosh-lite.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-on-bosh-lite)
+### **[Concourse Pipeline Patterns](concourse-pipeline-patterns)**  
+  - [Gated Pipelines](concourse-pipeline-patterns/gated-pipelines)  
+  - [Time triggered pipelines](concourse-pipeline-patterns/time-triggered-pipelines)  
+  - [Parameterized pipeline tasks](concourse-pipeline-patterns/parameterized-pipeline-tasks)  
+  - [Credentials Management with CredHub](https://github.com/pivotal-cf/pcf-pipelines/blob/master/docs/credhub-integration.md)  
+  - [Credentials Management with Vault](concourse-pipeline-patterns/vault-integration)  
+  - [Authenticate Concourse team members with PCF UAA](concourse-pipeline-patterns/uaa-authentication)  
 
-- [Deploying Concourse on a Bosh 1.0 Director](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-on-bosh-1.0)  
-[![Deploying Concourse on a Bosh 1.0 Director](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/concourse-and-bosh-1.0.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-on-bosh-1.0)
 
-- [Concourse pipeline integration with local Docker Registry](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/private-docker-registry)  
-[![Concourse and a Private Docker Registry](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/concourse-and-private-registry.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/private-docker-registry)
+  <img src="https://raw.githubusercontent.com/lsilvapvt/misc-support-files/master/docs/icons/pipeline-hacks.png" alt="Concourse Pipeline Hacks" width="100" ALIGN="RIGHT"  style="margin: 20px;"/>
 
-- [Deploying a Private Docker Registry with Bosh](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/private-docker-registry/docker-registry-release)  
-[![Docker Registry with Bosh](https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/docker-and-bosh.jpg)](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/private-docker-registry/docker-registry-release)
+### **[Concourse Pro Tips](concourse-pipeline-patterns)**   
+  - [Running tasks with images on S3 for disconnected environments](concourse-pipeline-hacks/docker-images-from-s3)  
+  - [Make Concourse retrieve an older version of a resource](concourse-pipeline-hacks/check-resource)  
+  - [Run a task container with a user other than `root`](concourse-pipeline-hacks/task-run-user)  
+  - [Configure Concourse with an HTTP/HTTPS proxy](concourse-pipeline-hacks/http-proxy-config)  
+  - [Running tasks and resources without a Docker registry](concourse-pipeline-hacks/docker-images-from-repo)  
+  - [Concourse pipeline integration with local Docker Registry](concourse-pipeline-hacks/private-docker-registry)  
+  - [Deploying a Private Docker Registry with Bosh](concourse-pipeline-hacks/private-docker-registry/docker-registry-release)  
 
+<img src="https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/concourse-and-artifactory.png" alt="Artifactory integration with Concourse pipelines" width="100" align="right" style="margin: 20px"/>
+
+### **[Integration with File Repositories](.)**   
+  - [JFrog Artifactory](pipelines/jfrog/artifactory-integration)
+  - [Azure blobstore](pipelines/azure/azure-blobstore-integration)  
+  - [Google Cloud Storage](pipelines/google/google-cloud-storage-integration)  
+
+<img src="https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/bg-pipeline-icon.jpg" alt="Blue-Green application deployment pipeline" width="105"  align="right" style="margin: 20px"/>
+
+### **[Application Development Pipelines](.)**   
+  - [Blue-Green application deployment](pipelines/appdev/blue-green-app-deployment)  
+  - [Application pipeline using multiple CF spaces](https://github.com/lsilvapvt/sample-app-pipeline)  
