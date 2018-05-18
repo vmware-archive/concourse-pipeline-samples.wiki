@@ -26,6 +26,13 @@ Sample code and recipes on Concourse CI pipelines and deployments.
   - [Concourse pipeline integration with local Docker Registry](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/private-docker-registry)  
   - [Deploying a Private Docker Registry with Bosh](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/private-docker-registry/docker-registry-release)  
 
+<img src="https://raw.githubusercontent.com/pivotalservices/concourse-pipeline-samples/master/common/images/remote_workers_icon.png" alt="Concourse Deployment Patterns" width="100" ALIGN="RIGHT"  style="margin: 20px;"/>
+
+### **[Concourse Deployment Patterns](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-deployment-patterns)**   
+  - [How to create a remote concourse worker](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-deployment-patterns/concourse-remote-worker)  
+
+
+
 <img src="http://www.cbronline.com/wp-content/uploads/2017/07/Pivotal-Cloud-Foundry.png" alt="Pipeline Samples" width="60" align="right" style="margin: 20px;"/>
 
 ### **[Sample PCF Pipelines](.)**  
