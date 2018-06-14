@@ -20,6 +20,7 @@ Sample code and recipes on Concourse CI pipelines and deployments.
 ### **[Concourse Pro Tips](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks)**   
   - [Running tasks with images on S3 for disconnected environments](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/docker-images-from-s3)  
   - [Make Concourse retrieve an older version of a resource](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/check-resource)  
+  - [Test Worker Connectivity](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/tasks/concourse/will-worker-connect)  
   - [Run a task container with a user other than `root`](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/task-run-user)  
   - [Configure Concourse with an HTTP/HTTPS proxy](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/http-proxy-config)  
   - [Running tasks and resources without a Docker registry](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/docker-images-from-repo)  
